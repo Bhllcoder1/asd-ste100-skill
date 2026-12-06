@@ -95,6 +95,24 @@ For ChatGPT, the Gemini app, or any assistant that cannot read files:
 1. Paste the full text of [`prompt.md`](prompt.md) at the start of the chat.
 2. Then send the text you want written or checked.
 
+## The `/asd` command
+
+Type `/asd` followed by your text. The agent writes STE in English and adds a translation in your language.
+
+| Tool | How to call it | Files in this repo |
+|---|---|---|
+| Claude Code (plugin) | `/asd` (also `/asd-ste100`, or `/asd-ste100:asd` in full form) | `commands/asd.md` |
+| Claude Code (manual) | `/asd` | Copy `.claude/commands/asd.md` to `~/.claude/commands/` (global) or your project's `.claude/commands/` |
+| Gemini CLI | `/asd` | Copy `.gemini/commands/asd.toml` to `~/.gemini/commands/` (global) or your project's `.gemini/commands/`. Run `/commands reload` if the CLI is open. |
+| Cursor | `/asd` | Copy `.cursor/commands/asd.md` to your project's `.cursor/commands/`. User-level commands were reported not to work. |
+| GitHub Copilot (VS Code, Visual Studio, JetBrains) | `/asd` | Copy `.github/prompts/asd.prompt.md` to your project. Copilot prompt files do not exist in every Copilot surface. |
+| Codex CLI | No `/asd`. Codex custom prompts are deprecated. Call the skill by name (for example `$asd-ste100`) or just ask for STE. | None |
+| Claude.ai / Claude Desktop, ChatGPT, other chat | No slash commands for this skill. Ask for STE in your message. | None |
+
+Only the Claude Code plugin path was tested (`/asd` and `/asd-ste100`). The other files follow each tool's documented format, but I did not run those tools.
+
+The Gemini, Cursor, and Copilot command files point to `skills/asd-ste100/SKILL.md`. Keep the `skills/` folder in the same project.
+
 ## Files in this repo
 
 | File | Purpose |
@@ -102,6 +120,7 @@ For ChatGPT, the Gemini app, or any assistant that cannot read files:
 | `skills/asd-ste100/SKILL.md` | The skill (single source of truth) |
 | `prompt.md` | Same rules without the YAML header, for pasting |
 | `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `.cursor/rules/asd-ste100.mdc` | Short files that point agents to the skill |
+| `commands/`, `.claude/commands/`, `.gemini/commands/`, `.cursor/commands/`, `.github/prompts/` | The `/asd` command for each tool |
 | `.claude-plugin/` | Claude Code plugin and marketplace manifests |
 
 ## Maintenance
@@ -119,6 +138,7 @@ Checked in search results, not by running each tool:
 - [Gemini CLI skills](https://geminicli.com/docs/cli/skills/) and [GEMINI.md](https://google-gemini.github.io/gemini-cli/docs/cli/gemini-md.html)
 - [Codex skills](https://developers.openai.com/codex/skills) and [Codex customization](https://developers.openai.com/codex/concepts/customization)
 - [Cursor rules](https://cursor.com/docs/rules)
+- [Gemini CLI custom commands](https://geminicli.com/docs/cli/custom-commands), [Cursor commands](https://docs.cursor.com/en/agent/chat/commands), [Codex custom prompts](https://developers.openai.com/codex/custom-prompts), [Copilot prompt files](https://code.visualstudio.com/docs/agent-customization/prompt-files)
 - [GitHub Copilot customization cheat sheet](https://docs.github.com/en/copilot/reference/customization-cheat-sheet)
 
 ## License
