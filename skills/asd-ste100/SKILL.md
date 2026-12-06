@@ -45,7 +45,13 @@ ASD-STE100 is a controlled language specification (originally for aerospace main
 - **Review:** give a table with: original sentence, rule broken, suggested STE rewrite.
 - Flag any word whose approved status you are unsure of. Say "check against the official dictionary" and do not guess.
 
-### Step 4: Examples
+### Step 4: Language of the answer
+- STE is English only. Always write the STE text in English, even if the user writes in another language.
+- If the user writes in another language (for example Turkish), add a full translation of the STE text in the user's language, directly after the English text. The translation is normal prose, not STE.
+- Write the notes, the list of changes, and the review table explanations in the user's language. Keep the original sentences and the STE rewrites in English.
+- If the source text is not English, first translate its meaning to English, then write STE. Tell the user when a meaning is unclear.
+
+### Step 5: Examples
 
 | Not STE | STE |
 |---|---|
