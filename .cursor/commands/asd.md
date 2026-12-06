@@ -1,0 +1,1 @@
+Follow the instructions in `skills/asd-ste100/SKILL.md` (ignore its YAML header). Write the STE text in English, then add a full translation in the language I use. The request is the text I type after the command.

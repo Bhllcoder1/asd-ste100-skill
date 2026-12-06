@@ -1,7 +1,9 @@
-﻿{
+{
   "name": "asd-ste100",
   "description": "Write and review technical text in ASD-STE100 Simplified Technical English",
-  "version": "1.0.1",
-  "author": { "name": "Bhllcoder1" },
+  "version": "1.0.2",
+  "author": {
+    "name": "Bhllcoder1"
+  },
   "license": "MIT"
 }
